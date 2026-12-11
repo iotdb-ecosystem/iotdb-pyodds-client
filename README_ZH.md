@@ -51,3 +51,7 @@ store.write(Batch(
 ```
 
 树模型写入使用 root 限定的设备路径。表模型写入需要数据库、简单表名和列名，并为每列提供 `TAG`、`ATTRIBUTE` 或 `FIELD` 分类。本仓库提供可复用的客户端与适配器，不修改或集成到其他机器学习项目中。
+
+## 上游来源
+
+本项目是 [`Shawshank-Smile/PYTSDA-TDengine`](https://github.com/Shawshank-Smile/PYTSDA-TDengine) 的 Apache IoTDB 对应实现，该上游是面向 TDengine 的IoT平台集成。上游采用 MIT 协议，本项目改编自上游的部分沿用该协议，署名见 [NOTICE](NOTICE)。
