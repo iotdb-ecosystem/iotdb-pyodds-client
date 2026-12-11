@@ -51,7 +51,3 @@ store.write(Batch(
 ```
 
 Tree writes accept root-qualified device paths. Table writes require a database, simple table and column identifiers, and one `TAG`, `ATTRIBUTE`, or `FIELD` category per column. This library provides a reusable client/adapter; it does not patch or integrate into another ML project.
-
-## Provenance
-
-This project is the Apache IoTDB counterpart of [`Shawshank-Smile/PYTSDA-TDengine`](https://github.com/Shawshank-Smile/PYTSDA-TDengine), a TDengine platform component integration. Upstream is licensed under MIT; any upstream code adapted for IoTDB remains under that license. Attribution is recorded in [NOTICE](NOTICE).
